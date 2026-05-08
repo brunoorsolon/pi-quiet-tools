@@ -1,6 +1,6 @@
 # Pi Quiet Tools
 
-A [Pi](https://github.com/nichochar/pi) extension that automatically compacts large tool outputs before they enter the model's context window, saving tokens without losing information.
+A [Pi](https://pi.dev/) extension that automatically compacts large tool outputs before they enter the model's context window, saving tokens without losing information.
 
 ## The Problem
 
